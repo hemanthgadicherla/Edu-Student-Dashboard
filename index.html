@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EduBoard — Student Dashboard</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://kit.fontawesome.com/a2d9b6f9f5.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Primary">
+      <div class="brand">
+        <h1>EduBoard</h1>
+      </div>
+      <nav class="nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#" class="active"><i class="fas fa-tachometer-alt" aria-hidden="true"></i> Dashboard</a></li>
+          <li><a href="#"><i class="fas fa-book" aria-hidden="true"></i> Subjects</a></li>
+          <li><a href="#"><i class="fas fa-calendar-check" aria-hidden="true"></i> Attendance</a></li>
+          <li><a href="#"><i class="fas fa-user" aria-hidden="true"></i> Profile</a></li>
+          <li><a href="#"><i class="fas fa-cog" aria-hidden="true"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <footer class="sidebar-foot">
+        <small>© <span id="year"></span> EduBoard</small>
+      </footer>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="search">
+          <input type="search" placeholder="Search assignments, subjects..." aria-label="Search">
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" aria-label="Notifications">
+            <i class="fas fa-bell"></i>
+            <span class="badge">3</span>
+          </button>
+          <div class="profile">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect rx='8' width='100%' height='100%' fill='%2395b8ff'/><text x='50%' y='55%' fill='white' font-size='22' font-family='Inter' font-weight='600' text-anchor='middle'>H</text></svg>" alt="Student avatar">
+            <span class="name">Hemanth</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="overview-cards" aria-labelledby="overview-heading">
+          <h2 id="overview-heading" class="visually-hidden">Student Overview</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>CGPA</h3>
+              <p class="large">7.33</p>
+            </article>
+            <article class="card">
+              <h3>Attendance</h3>
+              <p class="large">92% <span class="muted">(This semester)</span></p>
+            </article>
+            <article class="card">
+              <h3>Assignments Due</h3>
+              <p class="large">4</p>
+            </article>
+            <article class="card">
+              <h3>Total Credits</h3>
+              <p class="large">72</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="layout-grid">
+          <article class="panel progress-panel" aria-labelledby="progress-heading">
+            <header>
+              <h3 id="progress-heading">Course Progress</h3>
+            </header>
+            <table class="progress-table">
+              <thead>
+                <tr><th>Subject</th><th>Progress</th><th>Grade</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Programming with Python</td>
+                  <td>
+                    <div class="prog prog-86">
+                        <div class="prog-bar">86%</div>
+                    </div>
+                  </td>
+                  <td>A-</td>
+                </tr>
+                <tr>
+                  <td>Data Structures</td>
+                  <td>
+                    <div class="prog prog-72"><div class="prog-bar">72%</div></div>
+                  </td>
+                  <td>B+</td>
+                </tr>
+                <tr>
+                  <td>Physics</td>
+                  <td>
+                    <div class="prog prog-94"><div class="prog-bar">94%</div></div>
+                  </td>
+                  <td>A</td>
+                </tr>
+                <tr>
+                  <td>English Lit</td>
+                  <td>
+                    <div class="prog prog-63"><div class="prog-bar">63%</div></div>
+                  </td>
+                  <td>B</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+
+          <aside class="panel side-panel" aria-labelledby="deadlines-heading">
+            <header>
+              <h3 id="deadlines-heading">Upcoming Deadlines</h3>
+            </header>
+            <ul class="deadlines">
+              <li>
+                <span class="date"><strong>12</strong><small>Mar</small></span>
+                <div class="task">
+                  <p class="title">DS: Project Report</p>
+                  <p class="meta">Group submission • Due 23:59</p>
+                </div>
+              </li>
+              <li>
+                <span class="date"><strong>18</strong><small>Mar</small></span>
+                <div class="task">
+                  <p class="title">Programming: Problem Set 7</p>
+                  <p class="meta">Individual • 24:00</p>
+                </div>
+              </li>
+              <li>
+                <span class="date"><strong>25</strong><small>Mar</small></span>
+                <div class="task">
+                  <p class="title">Physics: Lab Report</p>
+                  <p class="meta">Submit via portal</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="profile-card">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72'><rect rx='12' width='100%' height='100%' fill='%2395b8ff'/><text x='50%' y='60%' fill='white' font-size='36' font-family='Inter' font-weight='700' text-anchor='middle'>HG</text></svg>" alt="Student avatar large">
+              <div class="info">
+                <h4>Hemanth Gadicherla</h4>
+                <p class="muted">Roll No: 217R1A1221</p>
+                <p>hemanthgadicherla26@gmail.com</p>
+                <p class="muted">Dept: Information Technology • CMRTC</p>
+              </div>
+            </div>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>Student dashboard — accessible semantic layout.</small>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
